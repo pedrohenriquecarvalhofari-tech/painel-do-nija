@@ -9,7 +9,7 @@ local Workspace = workspace
 
 --// WHITELIST
 local whitelist = {
-    ["doxPkwsXLBt"] = true,
+    ["Mytsuk88"] = true,
     ["ajudo_pessoas21"] = true,
     ["ninja_branco02"] = true
 }
